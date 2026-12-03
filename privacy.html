@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — MyStuff</title>
+  <meta name="description" content="MyStuff Privacy Policy: offline-first, zero data collection, no ads, no analytics, and optional Apple iCloud sync under your own Apple ID.">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img src="assets/app-icon.png" alt="MyStuff app icon">
+        <span class="brand-name">MyStuff</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./">
+          <span data-lang-block="en">Overview</span>
+          <span data-lang-block="zh">介绍</span>
+        </a>
+        <a class="active" href="privacy.html">
+          <span data-lang-block="en">Privacy</span>
+          <span data-lang-block="zh">隐私政策</span>
+        </a>
+        <a href="support.html">
+          <span data-lang-block="en">Support</span>
+          <span data-lang-block="zh">技术支持</span>
+        </a>
+        <button class="lang-toggle" type="button" data-lang-toggle>简体中文</button>
+      </nav>
+    </header>
+
+    <main>
+      <article class="paper-doc">
+        <div data-lang-block="en">
+          <h1>Privacy Policy</h1>
+          <div class="meta-line">Effective Date: December 3, 2026 · App: MyStuff (iOS / iPadOS)</div>
+
+          <div class="callout">
+            <strong>Plain-English Summary:</strong> We do not collect, transmit, sell, or share any of your personal data. MyStuff runs completely offline on your device without accounts, developer servers, advertising, or third-party analytics SDKs.
+          </div>
+
+          <h2>1. Data We Do Not Collect</h2>
+          <p>MyStuff collects <strong>no</strong> personal information, usage analytics, crash telemetry outside Apple's standard opt-in system diagnostics, device identifiers, advertising identifiers, or location data. There is no MyStuff user account and no developer-operated backend server.</p>
+
+          <h2>2. Local On-Device Storage &amp; Processing</h2>
+          <ul>
+            <li><strong>Home layout, items &amp; notes:</strong> Stored strictly inside your device's local app sandbox using Apple Core Data.</li>
+            <li><strong>Photos &amp; cutouts:</strong> Photos captured via Camera or imported from Photos are processed 100% on-device using Apple Vision frameworks (subject cutout, text recognition, barcode scanning, and on-device naming suggestions). Image files remain on your device and are never uploaded to any third-party server.</li>
+            <li><strong>Reminders:</strong> Expiry date reminders are scheduled purely as local iOS notifications (`UNUserNotificationCenter`).</li>
+            <li><strong>Spotlight &amp; Siri Shortcuts:</strong> Local search indexing via Apple Core Spotlight stays strictly on your device.</li>
+          </ul>
+
+          <h2>3. Optional Apple iCloud Sync &amp; Family Sharing</h2>
+          <p>iCloud sync is <strong>off by default</strong>. Only if you explicitly enable it in Settings will MyStuff use Apple's CloudKit framework to sync your journals and photos through your personal Apple iCloud account:</p>
+          <ul>
+            <li>Your synced data resides exclusively in Apple's iCloud Private Database (and Shared Database if you explicitly invite family members via Apple's system share sheet).</li>
+            <li>The developer cannot access, read, or decrypt your iCloud data.</li>
+            <li>Items marked <strong>"Only visible to me"</strong> inside a shared family journal are physically stored in your personal Private Store and are never shared with other participants.</li>
+          </ul>
+
+          <h2>4. Permissions Explained</h2>
+          <ul>
+            <li><strong>Camera:</strong> Used solely when you tap the capture seal to photograph household items or package expiry dates.</li>
+            <li><strong>Photo Library:</strong> Used solely when you pick existing item photos or save exported visuals.</li>
+            <li><strong>Notifications:</strong> Used solely for local expiry reminders and optional family activity alerts if you opt in.</li>
+            <li><strong>NFC (on supported devices):</strong> Used solely to write offline deep-link URI tags (`mystuff://furniture/...`) onto your own NFC stickers.</li>
+          </ul>
+
+          <h2>5. Backups, Control &amp; Deletion</h2>
+          <p>You retain full ownership of your data at all times. Exporting a complete offline backup archive (including rooms, furniture, items, and photos) is permanently free. Deleting items or uninstalling the app permanently removes local data from your device; if you enabled iCloud sync, you can disable it in Settings and manage or delete iCloud storage anytime in iOS Settings → Apple Account → iCloud.</p>
+
+          <h2>6. Purchases</h2>
+          <p>Optional one-time Pro unlocks are processed entirely by Apple through StoreKit / App Store. We never receive your payment card or billing details.</p>
+
+          <h2>7. Contact</h2>
+          <p>If you have any questions about this Privacy Policy, please contact the developer at <a href="mailto:lpk8848yahooo@gmail.com">lpk8848yahooo@gmail.com</a>.</p>
+        </div>
+
+        <div data-lang-block="zh">
+          <h1>隐私政策</h1>
+          <div class="meta-line">生效日期：2026 年 12 月 3 日 · 应用：MyStuff 小屋手帐（iOS / iPadOS）</div>
+
+          <div class="callout">
+            <strong>一句话总结：</strong>我们不收集、不上传、不出售也不共享你的任何个人数据。MyStuff 不设账号、不连自建服务器、不含广告、不含任何第三方统计或追踪 SDK，核心功能完全在你的设备本机离线运行。
+          </div>
+
+          <h2>1. 我们不收集的数据</h2>
+          <p>MyStuff 不收集你的身份信息、行为埋点、广告标识符、位置信息或物品记录。应用不存在 MyStuff 账号体系，也不存在由开发者运营的业务后端服务器。</p>
+
+          <h2>2. 本机离线存储与端侧智能处理</h2>
+          <ul>
+            <li><strong>房间、家具与物品记录：</strong>全部保存在你设备本地的应用沙盒（Apple Core Data）内。</li>
+            <li><strong>照片与抠图识别：</strong>通过相机拍摄或从相册导入的照片，全部在本机使用 Apple Vision 与系统原生端侧能力完成透明抠图、文字识别、条码识别与起名建议，照片文件只保存在本机，绝不上传第三方服务器。</li>
+            <li><strong>到期提醒：</strong>保质期提醒完全使用 iOS 本地通知调度，无需联网。</li>
+            <li><strong>Spotlight 搜索与快捷指令：</strong>所有检索索引仅存在于你的设备本机。</li>
+          </ul>
+
+          <h2>3. 可选的 Apple iCloud 同步与家庭共享</h2>
+          <p>iCloud 同步<strong>默认关闭</strong>。只有在你在「设置」中主动开启后，应用才会通过 Apple 原生 CloudKit 在你的个人 Apple iCloud 空间内同步手帐与照片：</p>
+          <ul>
+            <li>同步数据仅存放在你自己的 Apple iCloud 私有库（以及你通过系统邀请链接主动共享的家庭共享库）中；开发者完全无法访问或读取你的数据。</li>
+            <li>在共享家庭手帐中，被标记为<strong>「只有我能看到」</strong>的物品会从底层物理隔离至你的个人私有库，不会同步给其他家庭成员。</li>
+          </ul>
+
+          <h2>4. 系统权限说明</h2>
+          <ul>
+            <li><strong>相机权限：</strong>仅在你点击拍摄物品或补拍包装日期时调用。</li>
+            <li><strong>相册权限：</strong>仅在你主动从相册选取照片或保存导出内容时调用。</li>
+            <li><strong>通知权限：</strong>仅在你设置保质期提醒或主动开启提醒开关时请求。</li>
+            <li><strong>NFC 权限（支持的真机）：</strong>仅用于把离线开箱链接（<code>mystuff://furniture/...</code>）写入你自己的空白 NFC 贴纸。</li>
+          </ul>
+
+          <h2>5. 数据掌控、备份导出与删除</h2>
+          <p>你的数据完全归你所有。应用内<strong>导出完整离线备份（含全部房间、家具、物品与照片）永久免费、不设门槛</strong>。在应用内删除记录或卸载应用即会清除本机数据；若曾开启 iCloud 同步，可随时在应用设置中关闭，并在 iOS 系统「设置 → Apple 账户 → iCloud」中管理或清除云端数据。</p>
+
+          <h2>6. 购买与内购</h2>
+          <p>可选的一次性买断解锁完全由 Apple App Store / StoreKit 处理，我们不会接触你的任何支付或账单信息。</p>
+
+          <h2>7. 联系方式</h2>
+          <p>如对本隐私政策有任何疑问，请发送邮件至 <a href="mailto:lpk8848yahooo@gmail.com">lpk8848yahooo@gmail.com</a>。</p>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div>© 2026 MyStuff · LuinN</div>
+      <div class="footer-links">
+        <a href="./">
+          <span data-lang-block="en">Overview</span>
+          <span data-lang-block="zh">介绍</span>
+        </a>
+        <a href="support.html">
+          <span data-lang-block="en">Support &amp; FAQ</span>
+          <span data-lang-block="zh">支持与常见问题</span>
+        </a>
+        <a href="mailto:lpk8848yahooo@gmail.com">lpk8848yahooo@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
