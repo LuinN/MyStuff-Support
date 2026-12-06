@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — TinyNook (纸上小屋)</title>
-  <meta name="description" content="TinyNook Privacy Policy: offline-first, zero data collection, no ads, no analytics, and optional Apple iCloud sync under your own Apple ID.">
+  <title>Privacy Policy — TinyNook</title>
+  <meta name="description" content="TinyNook Privacy Policy: offline-first, zero data collection, no ads, no analytics, and optional Apple iCloud sync under your own Apple Account.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -15,12 +15,17 @@
     <header class="topbar">
       <a class="brand" href="./">
         <img src="assets/app-icon.png" alt="TinyNook app icon">
-        <span class="brand-name"><span data-lang-block="en">TinyNook</span><span data-lang-block="zh">纸上小屋</span></span>
+        <span class="brand-name" data-lang-block="en">TinyNook</span>
+        <span class="brand-name" data-lang-block="zh">纸上小屋 · TinyNook</span>
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="./">
           <span data-lang-block="en">Overview</span>
           <span data-lang-block="zh">介绍</span>
+        </a>
+        <a href="./#architecture">
+          <span data-lang-block="en">How it's built</span>
+          <span data-lang-block="zh">技术实现</span>
         </a>
         <a class="active" href="privacy.html">
           <span data-lang-block="en">Privacy</span>
@@ -38,7 +43,7 @@
       <article class="paper-doc">
         <div data-lang-block="en">
           <h1>Privacy Policy</h1>
-          <div class="meta-line">Effective Date: December 4, 2026 · App: TinyNook (iOS / iPadOS)</div>
+          <div class="meta-line">Effective Date: December 6, 2026 · App: TinyNook: 2.5D Home Journal (iOS / iPadOS)</div>
 
           <div class="callout">
             <strong>Plain-English Summary:</strong> We do not collect, transmit, sell, or share any of your personal data. TinyNook runs completely offline on your device without accounts, developer servers, advertising, or third-party analytics SDKs.
@@ -51,7 +56,7 @@
           <ul>
             <li><strong>Home layout, items &amp; notes:</strong> Stored strictly inside your device's local app sandbox using Apple Core Data.</li>
             <li><strong>Photos &amp; cutouts:</strong> Photos captured via Camera or imported from Photos are processed 100% on-device using Apple Vision frameworks (subject cutout, text recognition, barcode scanning, and on-device naming suggestions). Image files remain on your device and are never uploaded to any third-party server.</li>
-            <li><strong>Reminders:</strong> Expiry date reminders are scheduled purely as local iOS notifications (`UNUserNotificationCenter`).</li>
+            <li><strong>Reminders:</strong> Expiry date reminders are scheduled purely as local iOS notifications (<code>UNUserNotificationCenter</code>).</li>
             <li><strong>Spotlight &amp; Siri Shortcuts:</strong> Local search indexing via Apple Core Spotlight stays strictly on your device.</li>
           </ul>
 
@@ -74,7 +79,7 @@
           <p>You retain full ownership of your data at all times. Exporting a complete offline backup archive (including rooms, furniture, items, and photos) is permanently free. Deleting items or uninstalling the app permanently removes local data from your device; if you enabled iCloud sync, you can disable it in Settings and manage or delete iCloud storage anytime in iOS Settings → Apple Account → iCloud.</p>
 
           <h2>6. Purchases</h2>
-          <p>Optional one-time Pro unlocks are processed entirely by Apple through StoreKit / App Store. We never receive your payment card or billing details.</p>
+          <p>Optional one-time Lifetime Unlock purchases and Offer Code redemptions are processed entirely by Apple through StoreKit 2 and the App Store. We never receive your payment card or billing details.</p>
 
           <h2>7. Contact</h2>
           <p>If you have any questions about this Privacy Policy, please contact the developer at <a href="mailto:lpk8848yahooo@gmail.com">lpk8848yahooo@gmail.com</a>.</p>
@@ -82,14 +87,14 @@
 
         <div data-lang-block="zh">
           <h1>隐私政策</h1>
-          <div class="meta-line">生效日期：2026 年 12 月 4 日 · 应用：纸上小屋 TinyNook（iOS / iPadOS）</div>
+          <div class="meta-line">生效日期：2026 年 12 月 6 日 · 应用：纸上小屋 / TinyNook（iOS / iPadOS）</div>
 
           <div class="callout">
-            <strong>一句话总结：</strong>我们不收集、不上传、不出售也不共享你的任何个人数据。纸上小屋不设账号、不连自建服务器、不含广告、不含任何第三方统计或追踪 SDK，核心功能完全在你的设备本机离线运行。
+            <strong>一句话总结：</strong>我们不收集、不上传、不出售也不共享你的任何个人数据。纸上小屋（TinyNook）不设账号、不连自建服务器、不含广告、不含任何第三方统计或追踪 SDK，核心功能完全在你的设备本机离线运行。
           </div>
 
           <h2>1. 我们不收集的数据</h2>
-          <p>纸上小屋不收集你的身份信息、行为埋点、广告标识符、位置信息或物品记录。应用不存在自有账号体系，也不存在由开发者运营的业务后端服务器。</p>
+          <p>纸上小屋（TinyNook）不收集你的身份信息、行为埋点、广告标识符、位置信息或物品记录。应用不存在自有账号体系，也不存在由开发者运营的业务后端服务器。</p>
 
           <h2>2. 本机离线存储与端侧智能处理</h2>
           <ul>
@@ -117,7 +122,7 @@
           <p>你的数据完全归你所有。应用内<strong>导出完整离线备份（含全部房间、家具、物品与照片）永久免费、不设门槛</strong>。在应用内删除记录或卸载应用即会清除本机数据；若曾开启 iCloud 同步，可随时在应用设置中关闭，并在 iOS 系统「设置 → Apple 账户 → iCloud」中管理或清除云端数据。</p>
 
           <h2>6. 购买与内购</h2>
-          <p>可选的一次性买断解锁完全由 Apple App Store / StoreKit 处理，我们不会接触你的任何支付或账单信息。</p>
+          <p>可选的一次性买断解锁与优惠码兑换完全由 Apple App Store / StoreKit 2 处理，我们不会接触你的任何支付或账单信息。</p>
 
           <h2>7. 联系方式</h2>
           <p>如对本隐私政策有任何疑问，请发送邮件至 <a href="mailto:lpk8848yahooo@gmail.com">lpk8848yahooo@gmail.com</a>。</p>
@@ -126,7 +131,7 @@
     </main>
 
     <footer class="footer">
-      <div>© 2026 TinyNook · 纸上小屋 · LuinN</div>
+      <div>© 2026 TinyNook (纸上小屋) · Pengkun Liu</div>
       <div class="footer-links">
         <a href="./">
           <span data-lang-block="en">Overview</span>

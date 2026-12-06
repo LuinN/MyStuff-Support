@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support &amp; FAQ — TinyNook (纸上小屋)</title>
-  <meta name="description" content="Help, frequently asked questions, backup instructions, and direct developer support for TinyNook.">
+  <title>Support &amp; FAQ — TinyNook</title>
+  <meta name="description" content="Help, frequently asked questions, offer code redemption, offline backups, TestFlight beta, and direct developer support for TinyNook.">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -15,12 +15,17 @@
     <header class="topbar">
       <a class="brand" href="./">
         <img src="assets/app-icon.png" alt="TinyNook app icon">
-        <span class="brand-name"><span data-lang-block="en">TinyNook</span><span data-lang-block="zh">纸上小屋</span></span>
+        <span class="brand-name" data-lang-block="en">TinyNook</span>
+        <span class="brand-name" data-lang-block="zh">纸上小屋 · TinyNook</span>
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="./">
           <span data-lang-block="en">Overview</span>
           <span data-lang-block="zh">介绍</span>
+        </a>
+        <a href="./#architecture">
+          <span data-lang-block="en">How it's built</span>
+          <span data-lang-block="zh">技术实现</span>
         </a>
         <a href="privacy.html">
           <span data-lang-block="en">Privacy</span>
@@ -38,37 +43,39 @@
       <article class="paper-doc">
         <div data-lang-block="en">
           <h1>Support &amp; FAQ</h1>
-          <div class="meta-line">Need help, spotted a bug, or have a feature idea? We read every single message.</div>
+          <div class="meta-line">Need help, spotted a rough edge, or have a feature idea? I read and reply to every message.</div>
 
           <div class="callout" id="contact">
-            <strong>Direct Developer Contact:</strong><br>
+            <strong>Direct Developer Contact &amp; Links:</strong><br>
+            App Store: <a href="https://apps.apple.com/app/id6795382787" target="_blank" rel="noopener">TinyNook: 2.5D Home Journal</a><br>
+            TestFlight Public Beta: <a href="https://testflight.apple.com/join/KXMZZrdg" target="_blank" rel="noopener">testflight.apple.com/join/KXMZZrdg</a><br>
             Email: <a href="mailto:lpk8848yahooo@gmail.com?subject=TinyNook%20Support">lpk8848yahooo@gmail.com</a><br>
             Bug reports &amp; feature requests: <a href="https://github.com/LuinN/MyStuff-Support/issues" target="_blank" rel="noopener">GitHub Issues</a>
           </div>
 
           <div class="faq-item">
             <h3>How does the free tier vs. one-time purchase work?</h3>
-            <p>You can organize up to 50 items completely free — no time limit and no account needed. A single one-time purchase (Launch Early Bird $2.99, regular $6.99) unlocks unlimited items forever and supports Apple Family Sharing. Even if you stay on the free tier, viewing, searching, rearranging, and exporting full backups are never locked.</p>
+            <p>You can organize up to 50 items completely free, with no time limit and no account needed. A single one-time purchase (Launch Early Bird $2.99, regular $6.99) unlocks unlimited items forever and supports Apple Family Sharing. Even if you stay on the free tier, viewing, searching, rearranging, and exporting full backups are never locked.</p>
           </div>
 
           <div class="faq-item">
-            <h3>How do I restore my purchase on a new iPhone or iPad?</h3>
-            <p>Open <strong>Settings → Unlock Unlimited</strong> and tap <strong>Restore Purchases</strong> while signed into the same Apple Account (or any member account in your Apple Family Sharing group).</p>
+            <h3>How do I redeem an Offer Code or restore my purchase?</h3>
+            <p>In TinyNook v1.0.1+, open <strong>Settings (Journal Studio)</strong> and tap <strong>Redeem</strong> right inside the app to enter your code via Apple's native sheet. To restore on a new device or via Apple Family Sharing, make sure your device's <strong>Settings → Apple Account → Media &amp; Purchases</strong> is signed into the same Apple Account, then tap <strong>Restore</strong> in TinyNook Settings.</p>
           </div>
 
           <div class="faq-item">
             <h3>How do I back up or move my data offline?</h3>
-            <p>Go to <strong>Settings → Offline Backup &amp; Restore → Export Backup</strong>. TinyNook packages all your rooms, furniture, items, history, and photos into a single portable archive you can save to Files, AirDrop, or an external drive — and restore anytime.</p>
+            <p>Go to <strong>Settings → Care &amp; Data → Export Backup</strong>. TinyNook packages all your rooms, furniture, items, history, and photos into a single portable archive you can save to Files, AirDrop, or an external drive and restore anytime.</p>
           </div>
 
           <div class="faq-item">
             <h3>Can I track multiple spaces like my office desk, car trunk, or luggage?</h3>
-            <p>Yes! Tap the journal switcher next to the date at the top of the home screen to create and switch between separate spaces (Home, Office Desk, Car Trunk, Luggage, or custom rooms).</p>
+            <p>Yes! Tap the <strong>Spaces</strong> pill or tap your journal title at the top-left of the home screen to create and switch between separate spaces (Home, Office Desk, Car Trunk, Luggage, or custom rooms).</p>
           </div>
 
           <div class="faq-item">
             <h3>How do I enable iCloud sync or share a home journal with family?</h3>
-            <p>Go to <strong>Settings → iCloud Sync &amp; Family</strong> to enable Apple iCloud sync, then tap <strong>Family</strong> in the top-right corner of the home screen to send an Apple iCloud share invitation. Any item marked <em>"Only visible to me"</em> remains isolated in your personal private iCloud store.</p>
+            <p>Go to <strong>Settings → Care &amp; Data → iCloud Sync</strong> to enable Apple iCloud sync, then tap <strong>Family</strong> in the top-right corner of the home screen to send an Apple iCloud share invitation. Any item marked <em>"Only visible to me"</em> remains isolated in your personal private iCloud store.</p>
           </div>
 
           <div class="faq-item">
@@ -78,18 +85,25 @@
 
           <div class="faq-item">
             <h3>How do I switch between meters and feet/inches, or English and Chinese?</h3>
-            <p>Go to <strong>Settings → Language &amp; Units</strong>. Both language (System / English / 简体中文) and measurement units (Metric m / Imperial ft &amp; in) switch instantaneously without restarting the app.</p>
+            <p>Go to <strong>Settings → Look &amp; Reading</strong>. Both language (System / English / 简体中文) and measurement units (Metric m / Imperial ft &amp; in) switch instantaneously without restarting the app.</p>
           </div>
         </div>
 
         <div data-lang-block="zh">
           <h1>技术支持与常见问题</h1>
-          <div class="meta-line">遇到使用问题、闪退反馈或有想要的新功能？开发者会认真阅读每一封来信。</div>
+          <div class="meta-line">遇到使用问题、闪退反馈或有想要的新功能？开发者会认真阅读并回复每一封来信。</div>
 
           <div class="callout" id="contact-zh">
-            <strong>直接联系开发者：</strong><br>
-            电子邮箱：<a href="mailto:lpk8848yahooo@gmail.com?subject=%E7%BA%B8%E4%B8%8A%E5%B0%8F%E5%B1%8B%20%E5%8F%8D%E9%A6%88">lpk8848yahooo@gmail.com</a><br>
+            <strong>下载与直接联系开发者：</strong><br>
+            App Store（海外区）：<a href="https://apps.apple.com/app/id6795382787" target="_blank" rel="noopener">TinyNook: 2.5D Home Journal</a><br>
+            TestFlight 公开测试（国区可用）：<a href="https://testflight.apple.com/join/KXMZZrdg" target="_blank" rel="noopener">testflight.apple.com/join/KXMZZrdg</a><br>
+            电子邮箱：<a href="mailto:lpk8848yahooo@gmail.com?subject=TinyNook%20%E5%8F%8D%E9%A6%88">lpk8848yahooo@gmail.com</a><br>
             问题追踪与建议：<a href="https://github.com/LuinN/MyStuff-Support/issues" target="_blank" rel="noopener">GitHub Issues</a>
+          </div>
+
+          <div class="faq-item">
+            <h3>国区目前怎么体验？</h3>
+            <p>中国大陆 App Store 备案正在管局审核中，待下号后会立即同步上架。目前可以直接点击上方的 <strong>TestFlight 公开测试链接</strong>，无需外区账号即可在 iPhone / iPad 上安装最新的 1.0.1 体验完整功能。</p>
           </div>
 
           <div class="faq-item">
@@ -98,23 +112,23 @@
           </div>
 
           <div class="faq-item">
-            <h3>换新 iPhone / iPad 后如何恢复购买？</h3>
-            <p>登录同一个 Apple 账户（或已加入家人共享的成员账户），在应用内打开 <strong>设置 → 解锁不限数量</strong>，点击 <strong>恢复购买</strong> 即可。</p>
+            <h3>如何使用兑换码或恢复购买？</h3>
+            <p>请确认已更新到 <strong>1.0.1 及以上版本</strong>：在右上角「设置（手帐书房）」中点击 <strong>兑换码</strong> 即可直接在 App 内唤起苹果原生输码窗口。如用外区账号购买或兑换，请先确认手机「设置 → 顶部 Apple 账户 → 媒体与购买项目」正登录同一账号，再点 <strong>恢复购买</strong>。</p>
           </div>
 
           <div class="faq-item">
             <h3>如何完全离线备份和迁移我的手帐？</h3>
-            <p>打开 <strong>设置 → 备份与恢复 → 导出完整备份</strong>，系统会把你的全部房间、家具、物品记录与照片打包成一份独立压缩档，可存进「文件」App、隔空投送或 U 盘，随时一键还原。</p>
+            <p>打开 <strong>设置 → 守护与数据 → 导出备份</strong>，系统会把你的全部房间、家具、物品记录与照片打包成一份独立档案，可存进「文件」App、隔空投送或 U 盘，随时一键还原。</p>
           </div>
 
           <div class="faq-item">
             <h3>除了家里，还能记录工位、汽车后备箱或行李箱吗？</h3>
-            <p>可以！点击首页顶部日期旁的「多空间 / 换一本」，即可新建并切换多本独立手帐（提供工位、后备箱、行李箱、公寓等预设模板）。</p>
+            <p>可以！点击首页左上角的 <strong>多空间</strong> 按钮（或直接点击「我的家」标题），即可新建并切换多本独立手帐（提供工位、后备箱、行李箱、公寓等预设模板）。</p>
           </div>
 
           <div class="faq-item">
             <h3>如何开启 iCloud 同步或和家人共用同一本手帐？</h3>
-            <p>在 <strong>设置 → iCloud 同步与家庭</strong> 中主动开启同步后，点击首页右上角 <strong>家人</strong> 即可通过系统面板邀请家人加入。任何标记为「只有我能看到」的物品都会物理隔离在你的个人私有库中，家人完全不可见。</p>
+            <p>在 <strong>设置 → 守护与数据 → iCloud 同步</strong> 中主动开启同步后，点击首页右上角 <strong>家人</strong> 即可通过系统面板邀请家人加入。任何标记为「只有我能看到」的物品都会物理隔离在你的个人私有库中，家人完全不可见。</p>
           </div>
 
           <div class="faq-item">
@@ -124,14 +138,14 @@
 
           <div class="faq-item">
             <h3>如何切换公制/英制或中英文界面？</h3>
-            <p>打开 <strong>设置 → 语言与单位</strong> 即可实时切换简体中文 / English 以及公制（米）/ 英制（英尺与英寸），无需重启应用。</p>
+            <p>打开 <strong>设置 → 画面与阅读</strong> 即可实时切换简体中文 / English 以及公制（米）/ 英制（英尺与英寸），无需重启应用。</p>
           </div>
         </div>
       </article>
     </main>
 
     <footer class="footer">
-      <div>© 2026 TinyNook · 纸上小屋 · LuinN</div>
+      <div>© 2026 TinyNook (纸上小屋) · Pengkun Liu</div>
       <div class="footer-links">
         <a href="./">
           <span data-lang-block="en">Overview</span>

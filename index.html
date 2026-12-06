@@ -3,13 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TinyNook — 2.5D Home Journal · 纸上小屋</title>
-  <meta name="description" content="A calm, offline-first illustrated journal for your home. Sketch rooms, snap photos for instant cutouts, drag items into drawers, and never forget where anything lives.">
-  <meta property="og:title" content="TinyNook (纸上小屋) — 2.5D Home Journal">
-  <meta property="og:description" content="Turn your home into a calm 2.5D illustrated journal. On-device Vision cutouts, expiry reminders, printable QR box labels &amp; Home Screen widgets, 100% offline. $2.99 early bird one-time unlock.">
+  <title>TinyNook — 2.5D Offline Home Journal for iOS</title>
+  <meta name="description" content="An offline-first 2.5D illustrated home journal built in pure SwiftUI Canvas. Map your rooms, snap photos with on-device Vision cutouts, drag items into drawers, and light up rooms when searching at night.">
+  <meta property="og:title" content="TinyNook — 2.5D Offline Home Journal for iOS">
+  <meta property="og:description" content="Turn your home into a calm 2.5D illustrated journal in pure SwiftUI Canvas. On-device Vision cutouts, expiry reminders, printable QR box labels &amp; Home Screen widgets, 100% offline. Free up to 50 items, $2.99 one-time unlock.">
   <meta property="og:image" content="https://luinn.github.io/MyStuff-Support/assets/og-banner.png">
+  <meta property="og:url" content="https://luinn.github.io/MyStuff-Support/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TinyNook — 2.5D Offline Home Journal for iOS">
+  <meta name="twitter:description" content="Offline 2.5D illustrated home journal built with pure SwiftUI Canvas. Zero accounts, zero analytics, $2.99 early bird one-time unlock.">
   <meta name="twitter:image" content="https://luinn.github.io/MyStuff-Support/assets/og-banner.png">
   <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -21,12 +24,17 @@
     <header class="topbar">
       <a class="brand" href="./">
         <img src="assets/app-icon.png" alt="TinyNook app icon">
-        <span class="brand-name"><span data-lang-block="en">TinyNook</span><span data-lang-block="zh">纸上小屋</span></span>
+        <span class="brand-name" data-lang-block="en">TinyNook</span>
+        <span class="brand-name" data-lang-block="zh">纸上小屋 · TinyNook</span>
       </a>
       <nav class="nav" aria-label="Primary">
         <a class="active" href="./">
           <span data-lang-block="en">Overview</span>
           <span data-lang-block="zh">介绍</span>
+        </a>
+        <a href="#architecture">
+          <span data-lang-block="en">How it's built</span>
+          <span data-lang-block="zh">技术实现</span>
         </a>
         <a href="privacy.html">
           <span data-lang-block="en">Privacy</span>
@@ -42,44 +50,87 @@
 
     <main>
       <section class="hero">
-        <img class="hero-icon" src="assets/app-icon.png" alt="TinyNook illustrated house icon">
-        <div class="eyebrow">
-          <span data-lang-block="en">iOS 18+ · Offline-First · Zero Subscriptions</span>
-          <span data-lang-block="zh">iOS 18+ · 纯离线无账号 · 买断不订阅</span>
-        </div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-badge-row">
+              <img class="hero-icon-sm" src="assets/app-icon.png" alt="TinyNook illustrated house icon">
+              <div class="eyebrow">
+                <span data-lang-block="en">iOS 18+ · Offline-First · Zero Subscriptions</span>
+                <span data-lang-block="zh">iOS 18+ · 纯离线无账号 · 买断不订阅</span>
+              </div>
+            </div>
 
-        <h1 data-lang-block="en">
-          See your whole home <span class="highlight">at a glance</span>.<br>
-          Never forget where anything lives.
-        </h1>
-        <h1 data-lang-block="zh">
-          把你的小屋<span class="highlight">画进手帐</span>，<br>
-          随时一眼找到每件东西。
-        </h1>
+            <h1 data-lang-block="en">
+              Your home, drawn as a <span class="highlight">2.5D paper journal</span>.
+            </h1>
+            <h1 data-lang-block="zh">
+              把你的小屋<span class="highlight">画进手帐</span>，<br>
+              随时一眼找到每件东西。
+            </h1>
 
-        <p class="lead" data-lang-block="en">
-          TinyNook turns your rooms into a calm, sunlit 2.5D illustrated journal. Snap photos with instant on-device cutouts, drag items right into drawers and shelves, track expiry dates, and find anything in seconds — completely offline.
-        </p>
-        <p class="lead" data-lang-block="zh">
-          纸上小屋（TinyNook）把你的房间画成一座随昼夜变光的 2.5D 绘本小屋。拍照自动离线抠图成贴纸，直接拖进抽屉、柜子与桌面，提醒保质期与补货，天黑时搜词亮灯定位——完全离线，不建账号，不卖数据。
-        </p>
+            <p class="lead" data-lang-block="en">
+              TinyNook maps your rooms and furniture on a live isometric SwiftUI Canvas. Snap photos with on-device Vision cutouts, drop stickers straight into drawers, track expiry dates, and light up the right room when searching at night. No accounts, no servers, no ads.
+            </p>
+            <p class="lead" data-lang-block="zh">
+              纸上小屋（TinyNook）用纯 SwiftUI Canvas 把你的房间画成一座随昼夜变光的 2.5D 绘本小屋。拍照在手机本地自动抠出透明贴纸，直接拖进抽屉、柜子与桌面，提醒保质期与补货，夜里搜词会点亮对应房间的暖灯。完全离线，不建账号，不卖数据。
+            </p>
 
-        <div class="cta-row">
-          <a class="btn-primary" href="https://apps.apple.com/app/id6795382787" target="_blank" rel="noopener">
-            <span data-lang-block="en">Download on the App Store</span>
-            <span data-lang-block="zh">前往 App Store 下载</span>
-          </a>
-          <a class="btn-secondary" href="privacy.html">
-            <span data-lang-block="en">Read Our Privacy Promise</span>
-            <span data-lang-block="zh">阅读我们的隐私承诺</span>
-          </a>
-        </div>
+            <div class="cta-row">
+              <a class="btn-primary" href="https://apps.apple.com/app/id6795382787" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M11.182.008C11.148-.03 9.923.023 8.857 1.18c-1.066 1.156-.902 2.482-.878 2.516s1.52.087 2.475-1.258.762-2.391.728-2.43m3.314 11.733c-.048-.096-2.325-1.234-2.113-3.422s1.675-2.789 1.698-2.854-.597-.79-1.254-1.157a3.7 3.7 0 0 0-1.563-.434c-.108-.003-.483-.095-1.254.116-.508.139-1.653.589-1.968.607-.316.018-1.256-.522-2.267-.665-.647-.125-1.333.131-1.824.328-.49.196-1.422.754-2.074 2.237-.652 1.482-.311 3.83-.067 4.56s.625 1.924 1.273 2.796c.576.984 1.34 1.667 1.659 1.899s1.219.386 1.843.067c.502-.308 1.408-.485 1.766-.472.357.013 1.061.154 1.782.539.571.197 1.111.115 1.652-.105.541-.221 1.324-1.059 2.238-2.758q.52-1.185.473-1.282"/>
+                </svg>
+                <span data-lang-block="en">Download on the App Store</span>
+                <span data-lang-block="zh">App Store 下载（海外区）</span>
+              </a>
+              <a class="btn-secondary" href="https://testflight.apple.com/join/KXMZZrdg" target="_blank" rel="noopener">
+                <span data-lang-block="en">TestFlight Public Beta</span>
+                <span data-lang-block="zh">TestFlight 公测（国区可用）</span>
+              </a>
+            </div>
 
-        <div class="pricing-strip">
-          <span class="badge-deal" data-lang-block="en">Launch Early Bird: $2.99 one-time (Regular $6.99)</span>
-          <span class="badge-deal" data-lang-block="zh">首发早鸟买断：$2.99（正式价 $6.99）</span>
-          <span data-lang-block="en">Free up to 50 items · Apple Family Sharing included · Exports always free</span>
-          <span data-lang-block="zh">50 件内免费 · 含 Apple 家人共享 · 完整导出永久免费</span>
+            <div class="pricing-strip">
+              <div class="pricing-line">
+                <span class="badge-deal" data-lang-block="en">Launch Early Bird: $2.99 one-time (Reg. $6.99)</span>
+                <span class="badge-deal" data-lang-block="zh">首发早鸟买断：$2.99（原价 $6.99）</span>
+                <span data-lang-block="en">Free up to 50 items</span>
+                <span data-lang-block="zh">50 件内免费</span>
+              </div>
+              <div class="trust-pill" data-lang-block="en">
+                Apple Family Sharing included · Offline backup export always free · App Store label: <strong>Data Not Collected</strong>
+              </div>
+              <div class="trust-pill" data-lang-block="zh">
+                支持 Apple 家人共享 · 离线完整备份导出永久免费 · App Store 隐私标签：<strong>不收集数据</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-demo">
+            <div class="phone-frame">
+              <div class="phone-screen">
+                <video
+                  data-demo-video
+                  data-src-en="assets/demo/demo-en.mp4"
+                  data-src-zh="assets/demo/demo-zh.mp4"
+                  data-poster-en="assets/demo/demo-en-poster.jpg"
+                  data-poster-zh="assets/demo/demo-zh-poster.jpg"
+                  src="assets/demo/demo-en.mp4"
+                  poster="assets/demo/demo-en-poster.jpg"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  aria-label="TinyNook 20-second iOS screen recording">
+                </video>
+              </div>
+            </div>
+            <div class="demo-caption">
+              <span data-lang-block="en">20s iOS capture · SwiftUI Canvas</span>
+              <span data-lang-block="zh">20 秒真机录屏 · SwiftUI Canvas</span>
+              <button class="demo-toggle" type="button" data-demo-toggle>Pause</button>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -88,71 +139,168 @@
           <span data-lang-block="en">Inside the journal</span>
           <span data-lang-block="zh">手帐界面一览</span>
         </h2>
-        <div class="gallery">
-          <figure class="shot-card" style="margin:0;">
-            <img src="assets/shots/01_home_day.png" alt="TinyNook 2.5D illustrated home overview in daylight" loading="lazy">
+
+        <div class="gallery" data-lang-block="en">
+          <figure class="shot-card">
+            <img src="assets/shots/en/01_home_day.png" alt="TinyNook 2.5D illustrated home overview in daylight" loading="lazy">
           </figure>
-          <figure class="shot-card" style="margin:0;">
-            <img src="assets/shots/02_night_search.png" alt="TinyNook visual night search with warm lit rooms" loading="lazy">
+          <figure class="shot-card">
+            <img src="assets/shots/en/02_night_search.png" alt="TinyNook night search lighting up the matching room" loading="lazy">
           </figure>
-          <figure class="shot-card" style="margin:0;">
-            <img src="assets/shots/03_inside_fridge.png" alt="TinyNook shelf-by-shelf organizer and expiry tracking" loading="lazy">
+          <figure class="shot-card">
+            <img src="assets/shots/en/03_inside_fridge.png" alt="TinyNook shelf-by-shelf organizer and expiry tracking" loading="lazy">
           </figure>
-          <figure class="shot-card" style="margin:0;">
-            <img src="assets/shots/05_box_label.png" alt="TinyNook printable journal-style QR box label" loading="lazy">
+          <figure class="shot-card">
+            <img src="assets/shots/en/05_box_label.png" alt="TinyNook printable journal-style QR box label" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="gallery" data-lang-block="zh">
+          <figure class="shot-card">
+            <img src="assets/shots/zh/01_home_day.png" alt="纸上小屋 2.5D 白昼全景手帐" loading="lazy">
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/shots/zh/02_night_search.png" alt="纸上小屋 深夜搜词亮灯定位房间" loading="lazy">
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/shots/zh/03_inside_fridge.png" alt="纸上小屋 冰箱与柜内分层保质期收纳" loading="lazy">
+          </figure>
+          <figure class="shot-card">
+            <img src="assets/shots/zh/05_box_label.png" alt="纸上小屋 可打印手帐风二维码箱贴" loading="lazy">
           </figure>
         </div>
       </section>
 
       <section class="section">
         <h2 class="section-title">
-          <span data-lang-block="en">Why a journal instead of another spreadsheet?</span>
-          <span data-lang-block="zh">为什么是绘本手帐，而不是冷冰冰的表格？</span>
+          <span data-lang-block="en">Why a paper house instead of another spreadsheet?</span>
+          <span data-lang-block="zh">为什么画一座小屋，而不是做一张表格？</span>
         </h2>
 
         <div class="grid">
           <article class="card">
-            <div class="card-kicker" data-lang-block="en">Living 2.5D House</div>
-            <div class="card-kicker" data-lang-block="zh">会呼吸的 2.5D 小屋</div>
-            <h3 data-lang-block="en">Daylight, warm lamps &amp; real proportions</h3>
+            <div class="card-kicker" data-lang-block="en">Spatial Memory</div>
+            <div class="card-kicker" data-lang-block="zh">空间记忆</div>
+            <h3 data-lang-block="en">Daylight, warm lamps &amp; multiple spaces</h3>
             <h3 data-lang-block="zh">随时间变光，按真实比例画房摆柜</h3>
-            <p data-lang-block="en">Sketch multiple spaces (your home, office desk, car trunk, suitcase) in meters or feet/inches, stack boxes on shelves, and watch warm lamps light up matched rooms at night.</p>
-            <p data-lang-block="zh">支持多本空间手帐（家、工位、后备箱、行李箱），公制/英制自由画户型和箱叠箱，夜里搜索时命中的房间会亮起温暖灯光。</p>
+            <p data-lang-block="en">Sketch separate spaces (home, office desk, car trunk, suitcase) in meters or feet/inches, stack storage boxes on shelves, and watch warm lamps light up matched rooms when searching at night.</p>
+            <p data-lang-block="zh">支持多本独立空间手帐（家、工位、后备箱、行李箱），公制/英制自由画户型和箱叠箱，夜里搜索时命中的房间会亮起温暖灯光。</p>
           </article>
 
           <article class="card">
-            <div class="card-kicker" data-lang-block="en">On-Device Intelligence</div>
+            <div class="card-kicker" data-lang-block="en">On-Device Vision</div>
             <div class="card-kicker" data-lang-block="zh">全本地端侧识别</div>
-            <h3 data-lang-block="en">Snap once, get cutouts &amp; expiry dates</h3>
-            <h3 data-lang-block="zh">拍一下自动抠图、识字、算保质期</h3>
-            <p data-lang-block="en">Shoot a single object or a whole row at once. Apple Vision lifts transparent sticker cutouts, reads packaging text &amp; barcodes, and suggests expiry dates — all on your iPhone.</p>
-            <p data-lang-block="zh">支持单件连拍与“一次拍一排”。全程在 iPhone 本机用 Apple Vision 抠出透明贴纸、识读条码与包装日期，不上传任何照片。</p>
+            <h3 data-lang-block="en">Snap once for cutouts, OCR &amp; expiry dates</h3>
+            <h3 data-lang-block="zh">拍一下自动抠图、识字、挑保质期</h3>
+            <p data-lang-block="en">Shoot one object or a whole shelf at once. Apple Vision lifts transparent sticker cutouts, reads packaging text and barcodes, and pairs with a graphical calendar picker for expiry reminders.</p>
+            <p data-lang-block="zh">支持单件连拍与“一次拍一排”。全程在本机用 Apple Vision 抠出透明贴纸、识读条码与包装字样，配合原生图形日历直接选定保质期提醒。</p>
           </article>
 
           <article class="card">
             <div class="card-kicker" data-lang-block="en">Tactile Organization</div>
-            <div class="card-kicker" data-lang-block="zh">所见即所得的整理</div>
+            <div class="card-kicker" data-lang-block="zh">顺手且低摩擦</div>
             <h3 data-lang-block="en">Drag into drawers, QR labels &amp; widgets</h3>
             <h3 data-lang-block="zh">拖进抽屉、二维码箱贴与桌面小组件</h3>
-            <p data-lang-block="en">Drop stickers directly into opening drawers, return taken-out items in one tap, track lent items &amp; low stock, print journal-style QR box labels, and glance at your house on iOS Home Screen widgets.</p>
-            <p data-lang-block="zh">把贴纸直接拖进自动拉开的抽屉，拿出来后记住原位一键放回；支持借出登记、低库存补货清单、可打印手帐二维码箱贴以及随昼夜变光的桌面小组件。</p>
+            <p data-lang-block="en">Drop stickers directly into opening drawers, return taken-out items to their remembered spot in one tap, log lent items, print journal-style QR box labels, and glance at your house on iOS Home Screen widgets.</p>
+            <p data-lang-block="zh">把贴纸拖进自动拉开的抽屉，取出后记住原位一键放回；支持借出登记、低库存补货清单、可打印手帐二维码箱贴，以及随昼夜变光的桌面小组件。</p>
           </article>
 
           <article class="card">
-            <div class="card-kicker" data-lang-block="en">Private &amp; Fair</div>
+            <div class="card-kicker" data-lang-block="en">Private &amp; Offline</div>
             <div class="card-kicker" data-lang-block="zh">克制隐私与公道买断</div>
             <h3 data-lang-block="en">Zero accounts, optional Apple iCloud</h3>
             <h3 data-lang-block="zh">无需注册，可选 Apple iCloud 家庭共享</h3>
-            <p data-lang-block="en">No login walls, no ads, no analytics. Turn on Apple iCloud only if you want sync or family sharing — and items marked “Only visible to me” stay physically isolated in your private store.</p>
-            <p data-lang-block="zh">不设账号、无广告、无埋点统计。按需开启 Apple iCloud 同步与家人共用同一本手帐，标记为私人的物品从底层物理隔离，家人不可见。</p>
+            <p data-lang-block="en">Works 100% offline with zero telemetry. Turn on Apple iCloud only if you want sync or family sharing, and items marked "Only visible to me" stay physically isolated in your private store.</p>
+            <p data-lang-block="zh">不设账号、无广告、无行为埋点。按需开启 Apple iCloud 同步与家人共用同一本手帐，标记为私人的物品从底层物理隔离，家人不可见。</p>
           </article>
+        </div>
+      </section>
+
+      <section class="section" id="architecture">
+        <h2 class="section-title">
+          <span data-lang-block="en">How it's built</span>
+          <span data-lang-block="zh">技术实现与架构取舍</span>
+        </h2>
+
+        <div class="arch-card">
+          <div class="tech-pills">
+            <span class="tech-pill">SwiftUI Canvas</span>
+            <span class="tech-pill">Core Data</span>
+            <span class="tech-pill">Apple Vision</span>
+            <span class="tech-pill">StoreKit 2</span>
+            <span class="tech-pill">CloudKit</span>
+            <span class="tech-pill">CoreSpotlight</span>
+            <span class="tech-pill">WidgetKit</span>
+            <span class="tech-pill">0 third-party deps</span>
+          </div>
+
+          <div class="arch-list" data-lang-block="en">
+            <div class="arch-item">
+              <h3>Custom 2.5D engine in pure SwiftUI Canvas</h3>
+              <p>No SceneKit, RealityKit, or Unity. Isometric projection, painter's-algorithm depth sorting, hit-testing, and time-of-day sky lighting live in an isolated pure-Swift <code>World/</code> module with zero UI or database dependencies and full unit test coverage.</p>
+            </div>
+            <div class="arch-item">
+              <h3>Integer-grid spatial schema</h3>
+              <p>Programmatic Core Data stores room dimensions in whole meters and furniture placement in <code>0.1m</code> integer units to eliminate floating-point drift. Photos and cutouts stay on disk as relative paths, never as binary blobs in the database.</p>
+            </div>
+            <div class="arch-item">
+              <h3>Off-main-thread on-device Vision</h3>
+              <p>Subject cutouts use <code>VNGenerateForegroundInstanceMaskRequest</code> alongside local text and barcode recognition. Every image pipeline step is cancellable and never touches a remote API.</p>
+            </div>
+            <div class="arch-item">
+              <h3>Zero runtime dependencies &amp; Data Not Collected</h3>
+              <p>Built exclusively on native Apple frameworks. No analytics SDKs, no custom backend, and full offline JSON + photo archive export stays unlocked on the free tier so your inventory is never trapped.</p>
+            </div>
+          </div>
+
+          <div class="arch-list" data-lang-block="zh">
+            <div class="arch-item">
+              <h3>纯 SwiftUI Canvas 自研 2.5D 引擎</h3>
+              <p>不依赖 SceneKit、RealityKit 或 Unity。等距投影、画家算法深度排序、点击命中和昼夜光影配色全部抽离在零 UI、零数据库依赖的纯 Swift <code>World/</code> 模块中，几何与变换均有单元测试守护。</p>
+            </div>
+            <div class="arch-item">
+              <h3>整数网格数据模型 + 照片外置</h3>
+              <p>用纯代码构建兼容 CloudKit 的 Core Data 模型：房间存整米、家具坐标与尺寸存 <code>0.1m</code> 整数单位，杜绝浮点漂移；原图与透明贴纸只落本地沙盒并存相对路径，大图绝不塞进数据库。</p>
+            </div>
+            <div class="arch-item">
+              <h3>端侧 Apple Vision 异步流水线</h3>
+              <p>抠图基于 <code>VNGenerateForegroundInstanceMaskRequest</code>，配合本机文字、条码与保质期候选识别，全部离主线程可取消执行，照片从不上传任何服务器。</p>
+            </div>
+            <div class="arch-item">
+              <h3>零第三方依赖 · 真正的数据自由</h3>
+              <p>100% 原生 Apple 框架，零第三方统计/广告 SDK，零自建服务器。免费版也永久开放完整离线备份导出，你的物品记录永远不被软件绑架。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="feedback">
+        <div class="feedback-card">
+          <div>
+            <h3 data-lang-block="en">Built solo, actively shaped by early users</h3>
+            <h3 data-lang-block="zh">独立开发，正在按首批用户反馈持续打磨</h3>
+            <p data-lang-block="en">v1.0.1 just shipped with a graphical expiry calendar, clearer multi-space switching, and a pocket guide based on first-day user notes. If something feels awkward or a real storage habit breaks, I'd love to hear from you.</p>
+            <p data-lang-block="zh">v1.0.1 刚根据首批用户的建议补上了保质期原生图形日历、多空间醒目入口和单页上手小纸条。如果你觉得哪一步顺手度不够，或家里有某种收纳场景记不下来，欢迎直接来信或提 Issue。</p>
+          </div>
+          <div class="feedback-actions">
+            <a class="btn-primary" href="mailto:lpk8848yahooo@gmail.com?subject=TinyNook%20Feedback">
+              <span data-lang-block="en">Send Feedback</span>
+              <span data-lang-block="zh">发邮件提建议</span>
+            </a>
+            <a class="btn-secondary" href="https://github.com/LuinN/MyStuff-Support/issues" target="_blank" rel="noopener">
+              <span data-lang-block="en">GitHub Issues</span>
+              <span data-lang-block="zh">GitHub 反馈区</span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div>© 2026 TinyNook · 纸上小屋 · LuinN</div>
+      <div>© 2026 TinyNook (纸上小屋) · Pengkun Liu</div>
       <div class="footer-links">
+        <a href="https://apps.apple.com/app/id6795382787" target="_blank" rel="noopener">App Store</a>
+        <a href="https://testflight.apple.com/join/KXMZZrdg" target="_blank" rel="noopener">TestFlight</a>
         <a href="privacy.html">
           <span data-lang-block="en">Privacy Policy</span>
           <span data-lang-block="zh">隐私政策</span>
